@@ -71,7 +71,8 @@ packages:
     package-manager: 'pnpm'
   stylelint-order: {}
   stylelint-plugin-defensive-css: {}
-  stylelint-plugin-use-baseline: {}
+  stylelint-plugin-use-baseline:
+    package-manager: 'pnpm'
   stylelint-prettier: {}
   stylelint-scss: {}
   stylelint-selector-bem-pattern: {}
