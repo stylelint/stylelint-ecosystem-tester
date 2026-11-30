@@ -43,7 +43,8 @@ packages:
   stylelint-actions-formatters: {}
   stylelint-config-clean-order:
     package-manager: 'pnpm'
-  stylelint-config-css-modules: {}
+  stylelint-config-css-modules:
+    package-manager: 'pnpm'
   stylelint-config-html: {}
   stylelint-config-property-sort-order-smacss: {}
   stylelint-config-recess-order: {}
