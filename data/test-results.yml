@@ -96,7 +96,7 @@ stylelint-config-css-modules:
   next:
     status: failure
   previous:
-    status: failure
+    status: success
 stylelint-config-html:
   latest:
     status: success
