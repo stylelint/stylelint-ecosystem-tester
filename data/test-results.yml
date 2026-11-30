@@ -120,11 +120,11 @@ stylelint-config-recess-order:
     status: success
 stylelint-config-sass-guidelines:
   latest:
-    status: failure
+    status: success
   next:
-    status: failure
+    status: success
   previous:
-    status: failure
+    status: success
 stylelint-config-standard-scss:
   latest:
     status: success
@@ -271,7 +271,7 @@ stylelint-use-nesting:
   next:
     status: success
   previous:
-    status: success
+    status: failure
 stylelint-webpack-plugin:
   latest:
     status: success
