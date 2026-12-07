@@ -36,7 +36,7 @@ Each package is tested daily against the previous major, latest, and next Stylel
 | `nx-stylelint`                                      | [![nx-stylelint](https://img.shields.io/npm/v/nx-stylelint.svg)](https://www.npmjs.com/package/nx-stylelint)                                                                                                                | [github](https://github.com/Phillip9587/nx-stylelint)                                        |        ✅         |        ✅        |       ✅       |
 | `stylelint-actions-formatters`                      | [![stylelint-actions-formatters](https://img.shields.io/npm/v/stylelint-actions-formatters.svg)](https://www.npmjs.com/package/stylelint-actions-formatters)                                                                | [github](https://github.com/xt0rted/stylelint-actions-formatters)                            |        ✅         |        ✅        |       ✅       |
 | `stylelint-config-clean-order`                      | [![stylelint-config-clean-order](https://img.shields.io/npm/v/stylelint-config-clean-order.svg)](https://www.npmjs.com/package/stylelint-config-clean-order)                                                                | [github](https://github.com/kutsan/stylelint-config-clean-order)                             |        ✅         |        ✅        |       ✅       |
-| `stylelint-config-css-modules`                      | [![stylelint-config-css-modules](https://img.shields.io/npm/v/stylelint-config-css-modules.svg)](https://www.npmjs.com/package/stylelint-config-css-modules)                                                                | [github](https://github.com/pascalduez/stylelint-config-css-modules)                         |        ✅         |        ❌        |       ❌       |
+| `stylelint-config-css-modules`                      | [![stylelint-config-css-modules](https://img.shields.io/npm/v/stylelint-config-css-modules.svg)](https://www.npmjs.com/package/stylelint-config-css-modules)                                                                | [github](https://github.com/pascalduez/stylelint-config-css-modules)                         |        ❌         |        ✅        |       ✅       |
 | `stylelint-config-html`                             | [![stylelint-config-html](https://img.shields.io/npm/v/stylelint-config-html.svg)](https://www.npmjs.com/package/stylelint-config-html)                                                                                     | [github](https://github.com/ota-meshi/stylelint-config-html)                                 |        ✅         |        ✅        |       ✅       |
 | `stylelint-config-property-sort-order-smacss`       | [![stylelint-config-property-sort-order-smacss](https://img.shields.io/npm/v/stylelint-config-property-sort-order-smacss.svg)](https://www.npmjs.com/package/stylelint-config-property-sort-order-smacss)                   | [github](https://github.com/cahamilton/stylelint-config-property-sort-order-smacss)          |        ✅         |        ✅        |       ✅       |
 | `stylelint-config-recess-order`                     | [![stylelint-config-recess-order](https://img.shields.io/npm/v/stylelint-config-recess-order.svg)](https://www.npmjs.com/package/stylelint-config-recess-order)                                                             | [github](https://github.com/stormwarning/stylelint-config-recess-order)                      |        ✅         |        ✅        |       ✅       |
@@ -67,9 +67,9 @@ Each package is tested daily against the previous major, latest, and next Stylel
 
 Total 41 packages.
 
-- **Stylelint 17.16.0**: ✅ 30 passed, ❌ 11 failed
-- **Stylelint 18.2.0**: ✅ 35 passed, ❌ 6 failed
-- **Stylelint HEAD**: ✅ 35 passed, ❌ 6 failed
+- **Stylelint 17.16.0**: ✅ 29 passed, ❌ 12 failed
+- **Stylelint 18.2.0**: ✅ 36 passed, ❌ 5 failed
+- **Stylelint HEAD**: ✅ 36 passed, ❌ 5 failed
 
 <!-- END:PACKAGES -->
 

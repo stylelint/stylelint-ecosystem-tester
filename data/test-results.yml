@@ -92,11 +92,11 @@ stylelint-config-clean-order:
     status: success
 stylelint-config-css-modules:
   latest:
-    status: failure
-  next:
-    status: failure
-  previous:
     status: success
+  next:
+    status: success
+  previous:
+    status: failure
 stylelint-config-html:
   latest:
     status: success
