@@ -68,7 +68,7 @@ stylelint-test-rule-node:
   next:
     status: failure
   previous:
-    status: failure
+    status: success
 nx-stylelint:
   latest:
     status: success
