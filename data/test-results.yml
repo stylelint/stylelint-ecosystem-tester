@@ -148,11 +148,11 @@ stylelint-config-twbs-bootstrap:
     status: failure
 stylelint-config-wikimedia:
   latest:
-    status: failure
-  next:
-    status: failure
-  previous:
     status: success
+  next:
+    status: success
+  previous:
+    status: failure
 stylelint-config-xo:
   latest:
     status: success
@@ -239,7 +239,7 @@ stylelint-plugin-defensive-css:
     status: success
 stylelint-plugin-use-baseline:
   latest:
-    status: success
+    status: failure
   next:
     status: success
   previous:
