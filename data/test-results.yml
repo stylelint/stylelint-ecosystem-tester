@@ -239,7 +239,7 @@ stylelint-plugin-defensive-css:
     status: success
 stylelint-plugin-use-baseline:
   latest:
-    status: failure
+    status: success
   next:
     status: success
   previous:
