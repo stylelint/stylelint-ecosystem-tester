@@ -64,11 +64,11 @@ stylelint-test-rule-node:
     status: failure
 '@wordpress/stylelint-config':
   latest:
-    status: failure
+    status: success
   next:
     status: failure
   previous:
-    status: success
+    status: failure
 nx-stylelint:
   latest:
     status: success
