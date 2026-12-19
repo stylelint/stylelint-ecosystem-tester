@@ -40,6 +40,10 @@ packages:
     test-command: 'npm --prefix "$(git rev-parse --show-toplevel)" run test:unit -- "$(git rev-parse --show-prefix)"'
   nx-stylelint:
     package-manager: 'pnpm'
+    # nx-stylelint uses a remote cache which can cause false positives/negatives.
+    # Disabling it and raising the timeout ensure that we run a clean test for each stylelint version.
+    build-command: 'NX_SKIP_NX_CACHE=true NX_NO_CLOUD=true pnpm run build'
+    test-command: 'NX_SKIP_NX_CACHE=true NX_NO_CLOUD=true pnpm test -- --testTimeout=15000'
   stylelint-actions-formatters: {}
   stylelint-config-clean-order:
     package-manager: 'pnpm'
