@@ -21,7 +21,7 @@ Each package is tested daily against the previous major, latest, and next Stylel
 
 <!-- START:PACKAGES -->
 
-| Package                                             | npm                                                                                                                                                                                                                         | Repo                                                                                         | Stylelint 17.16.0 | Stylelint 18.2.0 | Stylelint HEAD |
+| Package                                             | npm                                                                                                                                                                                                                         | Repo                                                                                         | Stylelint 17.16.0 | Stylelint 18.3.0 | Stylelint HEAD |
 | :-------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------- | :---------------: | :--------------: | :------------: |
 | `jest-preset-stylelint` ⭐                          | [![jest-preset-stylelint](https://img.shields.io/npm/v/jest-preset-stylelint.svg)](https://www.npmjs.com/package/jest-preset-stylelint)                                                                                     | [github](https://github.com/stylelint/jest-preset-stylelint)                                 |        ✅         |        ✅        |       ✅       |
 | `stylelint-config-recommended` ⭐                   | [![stylelint-config-recommended](https://img.shields.io/npm/v/stylelint-config-recommended.svg)](https://www.npmjs.com/package/stylelint-config-recommended)                                                                | [github](https://github.com/stylelint/stylelint-config-recommended)                          |        ❌         |        ✅        |       ✅       |
@@ -68,7 +68,7 @@ Each package is tested daily against the previous major, latest, and next Stylel
 Total 41 packages.
 
 - **Stylelint 17.16.0**: ✅ 28 passed, ❌ 13 failed
-- **Stylelint 18.2.0**: ✅ 38 passed, ❌ 3 failed
+- **Stylelint 18.3.0**: ✅ 38 passed, ❌ 3 failed
 - **Stylelint HEAD**: ✅ 37 passed, ❌ 4 failed
 
 <!-- END:PACKAGES -->
