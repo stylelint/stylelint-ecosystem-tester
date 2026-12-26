@@ -64,7 +64,7 @@ stylelint-test-rule-node:
     status: failure
 '@wordpress/stylelint-config':
   latest:
-    status: success
+    status: failure
   next:
     status: failure
   previous:
@@ -281,7 +281,7 @@ stylelint-webpack-plugin:
     status: success
 vite-plugin-stylelint:
   latest:
-    status: success
+    status: failure
   next:
     status: success
   previous:
